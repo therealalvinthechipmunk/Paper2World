@@ -12,10 +12,10 @@ mathematical animation, and synchronized narration.
 </p>
 
 <p align="center">
-  **From Research Paper to Animated Explanation**<br>
+  From Research Paper to Animated Explanation<br>
   An animated explanation of
-  [**Flow Matching for Generative Modeling**]([https://www.google.com/goto?url=CAESWAHEIkXX6SVSCInjUr022IJ7IbbO-VH_l0JQgOIpwztxIz2BLA7_8ToJhFJ9Mrim8ySLG9Avvk6i8iu9XmxUHCSisU1_iMFzKBnglqDseBzs32NRH_tIOl4](https://arxiv.org/abs/2210.02747))<br>
-  *The foundation behind diffusion models.*
+  Flow Matching for Generative Modeling
+  (The foundation behind diffusion models)
 </p>
 
 ## How it works
