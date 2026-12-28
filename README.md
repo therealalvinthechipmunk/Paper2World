@@ -91,10 +91,11 @@ Server-Sent Events (SSE) stream pipeline progress to the React frontend, while c
 
     ## Final  result with audio
 
-<iframe
-  src="https://drive.google.com/file/d/1DxpCsY53gYgYVYBlDAzBjl05AlTLPf1n/preview"
-  width="100%"
-  height="480"
-  allow="autoplay"
-  allowfullscreen>
-</iframe>
+<h2 align="center">Final Result with Audio</h2>
+
+<p align="center">
+  <a href="https://drive.google.com/file/d/1DxpCsY53gYgYVYBlDAzBjl05AlTLPf1n/view">
+    <img src="assets/demo-thumbnail.png" width="85%" alt="Watch Paper2World demo">
+  </a>
+</p>
+<p align="center"><em>Watch the 30-second animated explanation with narration.</em></p>
