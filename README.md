@@ -19,30 +19,51 @@ mathematical animation, and synchronized narration.
   <br>
   <em>The foundation behind diffusion models.</em>
 </p>
-## How it works
 
-Paper2World turns a research paper into an explainer through a
-multi-stage pipeline:
+## How Paper2World Works
 
-1.  **Explanation generation** --- An LLM reads the paper and creates a
-    structured lesson plan, breaking complex ideas into teachable
-    segments.
-2.  **Explanation judging** --- A separate evaluator checks the
-    educational quality and requests revisions when the explanation
-    needs improvement.
-3.  **Parallel generation**
-    -   **Animation code:** an LLM generates Python scenes for Manim,
-        using Manim documentation retrieval (RAG) to ground code
-        generation and help recover from API or execution errors.
-    -   **Narration:** text-to-speech generates the spoken explanation
-        in smaller beats, with timing metadata derived from the audio.
-4.  **Manim rendering** --- The generated Python scenes are executed to
-    produce animated video segments.
-5.  **Audio-video synchronization** --- FFmpeg aligns the rendered
-    animation with the narration and merges them into synchronized
-    segments.
-6.  **Final video** --- Completed segments are assembled into a narrated
-    explainer video.
+Paper2World uses a multi-agent pipeline to transform research papers into narrated, animated explanations.
+
+### 1. PDF Understanding & Lesson Generation
+An LLM analyzes the uploaded research paper, identifying its key concepts, mathematical formulations, methodology, and findings. It converts them into a structured lesson plan containing core insights, visual metaphors, running examples, and narration.
+
+Three difficulty levels — Easy, Medium, and Hard — adapt the depth and complexity of explanations.
+
+### 2. LLM-as-Judge
+A separate evaluator assesses the generated lesson against six criteria, including conceptual clarity, meaningful visual metaphors, mathematical intuition, consistency of examples, animation potential, and narration quality.
+
+Failed evaluations trigger feedback-driven regeneration, with up to three attempts.
+
+### 3. Manim Code Generation & Documentation RAG
+A dedicated LLM agent translates each lesson segment into executable Python animations using [Manim](https://www.manim.community/).
+
+To reduce API hallucinations, the system uses a documentation-based RAG pipeline:
+- Manim documentation is chunked and embedded using OpenAI `text-embedding-3-large`.
+- Embeddings are stored in ChromaDB.
+- Rendering errors trigger semantic retrieval of relevant documentation.
+- Retrieved examples and API references are injected into subsequent code-generation attempts.
+
+### 4. Parallel Narration & Audio Synchronization
+Narration is generated using Gemini TTS through OpenRouter, with OpenAI TTS as an alternative.
+
+The narration is split into sentence-level beats. Each audio segment is measured to establish precise timing metadata, which guides animation durations.
+
+### 5. Rendering & Video Synchronization
+Manim renders individual animation segments. FFmpeg and ffprobe measure and synchronize video and audio durations through playback-speed adjustments, frame freezing, or trimming before concatenating everything into the final MP4.
+
+### 6. Pipeline Parallelism & Streaming
+A four-worker `ThreadPoolExecutor` overlaps code generation, rendering, and synchronization across segments.
+
+Completed segments become available to the frontend as soon as they're ready, rather than waiting for the entire video.
+
+Server-Sent Events (SSE) stream pipeline progress to the React frontend, while checkpoints allow completed work to be reused after interruptions.
+
+### Key Engineering Highlights
+- **Multi-agent architecture:** Separates educational reasoning, quality evaluation, code generation, and narration.
+- **Retrieval-Augmented Generation:** Grounds animation code generation in actual Manim documentation.
+- **Pipeline parallelism:** Reduces time to first watchable content.
+- **Beat-level synchronization:** Aligns narration with visual explanations using measured audio durations.
+- **Fault tolerance:** Retries, checkpoints, and reusable intermediate outputs.
 
 ## Design
 
