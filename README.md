@@ -12,7 +12,6 @@ mathematical animation, and synchronized narration.
 </p>
 
 <p align="center">
-  From Research Paper to Animated Explanation<br>
   An animated explanation of
   Flow Matching for Generative Modeling
   (The foundation behind diffusion models)
