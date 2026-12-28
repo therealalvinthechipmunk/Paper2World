@@ -44,32 +44,11 @@ multi-stage pipeline:
 6.  **Final video** --- Completed segments are assembled into a narrated
     explainer video.
 
-## Architecture
+## Design
 
-The high-level flow is:
-
-``` mermaid
-flowchart TD
-    A["Research paper PDF"] --> B["Explanation generator"]
-    B --> C["Structured lesson plan"]
-    C --> D["Explanation judge"]
-    D -->|Revise| B
-    D -->|Approved| E["Parallel generation"]
-
-    E --> F["Manim code generation"]
-    E --> G["Audio generation and beat timing"]
-
-    F --> H["Execute and validate"]
-    H -->|Error| I["Manim documentation RAG"]
-    I --> F
-    H -->|Success| J["Manim rendering"]
-
-    G --> K["Audio timeline"]
-    J --> L["Audio-video synchronization"]
-    K --> L
-    L --> M["Synchronized segments"]
-    M --> N["Final explainer video"]
-```
+<p align="center">
+  <img src="Paper2World Research Pipeline.png" alt="Architecture" width="100%">
+</p>
 
 ## Key engineering ideas
 
