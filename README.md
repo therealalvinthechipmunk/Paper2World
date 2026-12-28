@@ -89,11 +89,6 @@ Server-Sent Events (SSE) stream pipeline progress to the React frontend, while c
 -   **Resumability:** checkpoints and reusable outputs can reduce
     repeated work after an interrupted run.
 
-<h2 align="center">Final Result with Audio</h2>
+## Final result with narration
 
-<p align="center">
-  <a href="https://drive.google.com/file/d/1DxpCsY53gYgYVYBlDAzBjl05AlTLPf1n/view">
-    <img src="assets/demo-thumbnail.png" width="85%" alt="Watch Paper2World demo">
-  </a>
-</p>
-<p align="center"><em>Watch the 30-second animated explanation with narration.</em></p>
+https://github.com/user-attachments/assets/9eeff621-1d92-4d35-a17f-bff6d23281fe
