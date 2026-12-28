@@ -13,7 +13,7 @@ mathematical animation, and synchronized narration.
 
 <p align="center">
   An animated explanation of
-  Flow Matching for Generative Modeling
+  [Flow Matching for Generative Modeling](https://arxiv.org/abs/2210.02747)
   (The foundation behind diffusion models)
 </p>
 
