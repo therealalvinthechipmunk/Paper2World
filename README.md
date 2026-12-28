@@ -12,9 +12,13 @@ mathematical animation, and synchronized narration.
 </p>
 
 <p align="center">
-  An animated explanation of [**Flow Matching for Generative Modeling**](https://arxiv.org/abs/2210.02747) (The foundation behind diffusion models).
+  An animated explanation of
+  <a href="https://arxiv.org/abs/2210.02747">
+    <strong>Flow Matching for Generative Modeling</strong>
+  </a>
+  <br>
+  <em>The foundation behind diffusion models.</em>
 </p>
-
 ## How it works
 
 Paper2World turns a research paper into an explainer through a
