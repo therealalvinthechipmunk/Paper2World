@@ -88,3 +88,12 @@ Server-Sent Events (SSE) stream pipeline progress to the React frontend, while c
     entire video to be produced.
 -   **Resumability:** checkpoints and reusable outputs can reduce
     repeated work after an interrupted run.
+
+    ## Final  result with audio
+
+    ## Demo
+
+<p align="center">
+  <video src="flow_matching.mp4" controls width="100%">
+  </video>
+</p>
