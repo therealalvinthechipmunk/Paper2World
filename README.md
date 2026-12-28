@@ -7,12 +7,7 @@ animated explanations. Upload a paper, choose an explanation level, and
 get a structured explainer that combines conceptual teaching,
 mathematical animation, and synchronized narration.
 
-```{=html}
-<p align="center">
-```
-<img src="flow_matching" alt="Paper2World system architecture: research paper PDF through explanation generation, judging, code and audio generation, Manim rendering, synchronization, and final explainer video" width="100%">`{=html}
-```{=html}
-</p>
+<img src="flow_matching" alt="Paper2World system architecture: research paper PDF through explanation generation, judging, code and audio generation, Manim rendering, synchronization, and final explainer video" width="100%">
 ```
 ## How it works
 
