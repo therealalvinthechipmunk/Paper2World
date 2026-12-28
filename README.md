@@ -7,8 +7,17 @@ animated explanations. Upload a paper, choose an explanation level, and
 get a structured explainer that combines conceptual teaching,
 mathematical animation, and synchronized narration.
 
-<img src="flow_matching" alt="Paper2World system architecture: research paper PDF through explanation generation, judging, code and audio generation, Manim rendering, synchronization, and final explainer video" width="100%">
-```
+<p align="center">
+  <img src="flow_matching.gif" alt="Flow Matching animated explanation" width="100%">
+</p>
+
+<p align="center">
+  **From Research Paper to Animated Explanation**<br>
+  An animated explanation of
+  [**Flow Matching for Generative Modeling**]([https://www.google.com/goto?url=CAESWAHEIkXX6SVSCInjUr022IJ7IbbO-VH_l0JQgOIpwztxIz2BLA7_8ToJhFJ9Mrim8ySLG9Avvk6i8iu9XmxUHCSisU1_iMFzKBnglqDseBzs32NRH_tIOl4](https://arxiv.org/abs/2210.02747))<br>
+  *The foundation behind diffusion models.*
+</p>
+
 ## How it works
 
 Paper2World turns a research paper into an explainer through a
